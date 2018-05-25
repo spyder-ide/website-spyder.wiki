@@ -1,6 +1,7 @@
-## Categories:
-
 The basic idea is that since categories are mutually exclusive (only one can be applied per post), we use them to denote the type/purpose of the post, which should generally fit only one; while tags, since they are intended to be more specific and applied in multiple, should denote post topics and subtopics, of which there can be several.
+
+
+## Categories
 
 * **Releases** are for release announcements for Spyder and directly affliated projects/plugins (i.e. those under the spyder-ide organization; this can include formal public betas, release candidates, and final releases)
 * **Previews** are for first looks at features, enhancements, and new plugins/projects before first release (alphas can be included here). 
@@ -12,7 +13,7 @@ The basic idea is that since categories are mutually exclusive (only one can be 
 
 ## Tags
 
-Tags are generally straightforward and can be added to if appropriate and agreed upon (i.e. the tag would be expected to receive at least a few relevant posts per year). Main areas for addition are mentioned below. Tag groups below may be intended to be exclusive (i.e. only one of the group should be used) or non-exclusive (as many as applicable should be used); generally, the purpose of exclusivity is to either ensure posts don't acquire too many tags as to make them less useful, or to help tighly focus the content of posts so as to keep readers engaged and target more, shorter posts rather than a few long dissertations
+Tags are generally straightforward and can be added to if appropriate and agreed upon (i.e. the tag would be expected to receive at least a few relevant posts per year). Main areas for addition are mentioned below. Tag groups below may be intended to be exclusive (i.e. only one of the group should be used) or non-exclusive (as many as applicable should be used); generally, the purpose of exclusivity is to either ensure posts don't acquire too many tags as to make them less useful, or to help tightly focus the content of posts so as to keep readers engaged and target more, shorter posts rather than a few long dissertations
 
 * **Spyder3**, **Spyder4** 
   *Usage*: For anything, particularly ``Releases``, related to those respective branches
