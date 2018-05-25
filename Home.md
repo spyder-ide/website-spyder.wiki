@@ -1,0 +1,1 @@
+Welcome to the Spyder website wiki! Its main purpose at the moment is provide guides and guidance on formatting and submitting a blog post for the Spyder site. We welcome your contributions; check it out!
